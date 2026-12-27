@@ -200,6 +200,11 @@ section { scroll-margin-top: 64px; }
 .studio .words p { font-size: 19px; }
 .studio .words p + p { margin-top: 14px; }
 .studio .words b { color: var(--sand); }
+.statement { max-width: 760px; margin-top: 22px; }
+.statement p { font-size: 19px; }
+.statement p + p { margin-top: 14px; }
+.statement .say { font-size: clamp(21px, 3vw, 28px); line-height: 1.4; color: var(--sand); font-weight: 500; }
+.statement .say em { font-style: normal; color: var(--turq-hi); }
 .links { list-style: none; border-top: 1px solid var(--line); }
 .links li { border-bottom: 1px solid var(--line); }
 .links a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 2px; color: var(--sand); }
