@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
-  <!-- Reformat Games icon: a stroke-drawn R in sand on a night tile, its leg the turquoise channel. -->
-  <rect width="120" height="120" rx="20" fill="#14171c"/>
-  <path d="M38 94 V26 H64 a19 19 0 0 1 0 38 H38" fill="none" stroke="#e8d3ae" stroke-width="12" stroke-linejoin="miter" stroke-linecap="square"/>
-  <path d="M64 66 L86 92" fill="none" stroke="#2ba6a0" stroke-width="12" stroke-linecap="round"/>
-</svg>
