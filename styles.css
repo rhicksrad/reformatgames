@@ -53,7 +53,7 @@ section { scroll-margin-top: 64px; }
   border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; gap: 16px; min-height: 58px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--sand); font-weight: 700; font-size: 20px; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
-.brand img { width: 30px; height: 30px; }
+.brand img { width: 40px; height: 40px; }
 .brand:hover { text-decoration: none; color: #fff; }
 .nav { margin-left: auto; }
 .nav summary { list-style: none; }
